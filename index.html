@@ -1,0 +1,2748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Vijay.Leads – Professional Website Development for Local Businesses | Karnataka</title>
+  <meta name="description" content="Vijay.Leads builds fast, SEO-friendly, mobile-responsive websites for local businesses, agriculture shops, medical stores, hotels, and schools in Karnataka. Get your business online today!">
+  <meta name="keywords" content="website development, local business website, Karnataka, SEO, Google Business Profile, agriculture website, hotel website, medical store website, school website, web design India">
+  <meta name="author" content="Vijay.Leads">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://vijayleads.com/">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Vijay.Leads – Professional Website Development for Local Businesses">
+  <meta property="og:description" content="We build fast, SEO-friendly websites that help local businesses attract more customers through Google Search.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vijayleads.com/">
+  <meta property="og:site_name" content="Vijay.Leads">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vijay.Leads – Website Development for Local Businesses">
+  <meta name="twitter:description" content="Fast, SEO-friendly websites for local businesses. Grow your business online with Vijay.Leads.">
+
+  <!-- Structured Data – LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Vijay.Leads",
+    "description": "Professional website development company that builds fast, SEO-friendly websites for local businesses in Karnataka.",
+    "url": "https://vijayleads.com",
+    "email": "info@vijayleads.com",
+    "telephone": "+91-8546813507",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Karnataka",
+      "addressCountry": "IN"
+    },
+    "areaServed": "Karnataka, India",
+    "priceRange": "₹₹",
+    "sameAs": [],
+    "serviceType": ["Website Development", "Local SEO", "Google Business Profile Setup", "Domain & Hosting"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "87"
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS -->
+  <style>
+/* ===================================
+   Vijay.Leads – Premium Landing Page
+   Custom Styles & Animations
+   =================================== */
+
+/* Custom Properties */
+:root {
+  --primary: #3b82f6;
+  --primary-dark: #2563eb;
+  --primary-light: #60a5fa;
+  --dark-bg: #0a0f1a;
+  --dark-card: #111827;
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-green: #22c55e;
+  --whatsapp: #25D366;
+}
+
+/* Base Resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--dark-bg);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark-bg); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary-light); }
+
+/* Selection */
+::selection { background: var(--primary); color: white; }
+
+/* ===================================
+   Glassmorphism
+   =================================== */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(59, 130, 246, 0.12);
+}
+
+/* ===================================
+   Typography
+   =================================== */
+.gradient-text {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-warm {
+  background: linear-gradient(135deg, #f59e0b, #ef4444, #ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===================================
+   Buttons
+   =================================== */
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: white;
+  padding: 16px 36px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(59, 130, 246, 0.35);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-primary:hover::before { left: 100%; }
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(59, 130, 246, 0.5);
+}
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  color: white;
+  padding: 16px 36px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(37, 211, 102, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-whatsapp::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.btn-whatsapp:hover::before { left: 100%; }
+
+.btn-whatsapp:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(37, 211, 102, 0.5);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  padding: 16px 36px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.btn-outline:hover {
+  border-color: var(--primary);
+  background: rgba(59, 130, 246, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(59, 130, 246, 0.2);
+}
+
+/* ===================================
+   Hero Section
+   =================================== */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0a0f1a 0%, #0f172a 40%, #1e1b4b 100%);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -15%;
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.12) 0%, transparent 65%);
+  border-radius: 50%;
+  animation: heroGlow 8s ease-in-out infinite;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -25%;
+  left: -8%;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.08) 0%, transparent 65%);
+  border-radius: 50%;
+  animation: heroGlow 10s ease-in-out infinite reverse;
+}
+
+/* Floating Shapes */
+.floating-shapes {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.07;
+}
+
+.shape-1 {
+  width: 350px;
+  height: 350px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  top: 8%;
+  right: 3%;
+  animation: shapeFloat 20s ease-in-out infinite;
+}
+
+.shape-2 {
+  width: 240px;
+  height: 240px;
+  background: linear-gradient(135deg, #06b6d4, #3b82f6);
+  bottom: 15%;
+  left: 8%;
+  animation: shapeFloat 16s ease-in-out infinite reverse;
+}
+
+.shape-3 {
+  width: 180px;
+  height: 180px;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  top: 45%;
+  right: 25%;
+  animation: shapeFloat 22s ease-in-out infinite 3s;
+}
+
+.shape-4 {
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+  top: 20%;
+  left: 25%;
+  animation: shapeFloat 18s ease-in-out infinite 5s;
+}
+
+/* Particles */
+#particles {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.particle {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: rgba(59, 130, 246, 0.6);
+  border-radius: 50%;
+  animation: particleFloat linear infinite;
+}
+
+/* ===================================
+   Keyframe Animations
+   =================================== */
+@keyframes heroGlow {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 1; }
+  50% { transform: translateY(-40px) scale(1.05); opacity: 0.8; }
+}
+
+@keyframes shapeFloat {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+  25% { transform: translate(40px, -30px) rotate(90deg) scale(1.08); }
+  50% { transform: translate(-20px, 40px) rotate(180deg) scale(0.95); }
+  75% { transform: translate(30px, 15px) rotate(270deg) scale(1.03); }
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  10% { opacity: 0.8; }
+  90% { opacity: 0.8; }
+  100% {
+    transform: translate(var(--tx), var(--ty));
+    opacity: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.7); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.3); }
+  50% { box-shadow: 0 0 50px rgba(59, 130, 246, 0.6); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-12px); }
+  60% { transform: translateY(-6px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ===================================
+   Scroll Animations
+   =================================== */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-on-scroll.from-left {
+  transform: translateX(-60px);
+}
+
+.animate-on-scroll.from-left.visible {
+  transform: translateX(0);
+}
+
+.animate-on-scroll.from-right {
+  transform: translateX(60px);
+}
+
+.animate-on-scroll.from-right.visible {
+  transform: translateX(0);
+}
+
+.animate-on-scroll.scale-up {
+  transform: scale(0.85);
+}
+
+.animate-on-scroll.scale-up.visible {
+  transform: scale(1);
+}
+
+.animate-delay-1 { transition-delay: 0.1s; }
+.animate-delay-2 { transition-delay: 0.2s; }
+.animate-delay-3 { transition-delay: 0.3s; }
+.animate-delay-4 { transition-delay: 0.4s; }
+.animate-delay-5 { transition-delay: 0.5s; }
+.animate-delay-6 { transition-delay: 0.6s; }
+.animate-delay-7 { transition-delay: 0.7s; }
+.animate-delay-8 { transition-delay: 0.8s; }
+
+/* ===================================
+   Section Divider
+   =================================== */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.25), transparent);
+  margin: 0;
+}
+
+/* ===================================
+   Service Card Icons
+   =================================== */
+.service-card {
+  position: relative;
+  overflow: visible;
+}
+
+.service-emoji {
+  position: absolute;
+  top: -14px;
+  right: -10px;
+  font-size: 30px;
+  line-height: 1;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.5));
+  transform: rotate(8deg);
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+.service-card:hover .service-emoji {
+  transform: rotate(-6deg) scale(1.15);
+}
+
+.service-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.service-icon::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  background: inherit;
+  opacity: 0.3;
+  filter: blur(12px);
+  z-index: -1;
+  transition: opacity 0.4s ease;
+}
+
+.glass-card:hover .service-icon::after {
+  opacity: 0.6;
+}
+
+/* ===================================
+   Portfolio Cards
+   =================================== */
+.portfolio-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 20px;
+  aspect-ratio: 16/10;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  text-decoration: none;
+}
+
+.live-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 100px;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  color: #4ade80;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.8);
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+.portfolio-card .card-bg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-card .card-bg i {
+  font-size: 64px;
+  opacity: 0.15;
+  transition: all 0.5s ease;
+}
+
+.portfolio-card:hover .card-bg {
+  transform: scale(1.1);
+}
+
+.portfolio-card:hover .card-bg i {
+  opacity: 0.25;
+  transform: scale(1.2);
+}
+
+.portfolio-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 30%, rgba(0, 0, 0, 0.85) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+  transition: all 0.4s ease;
+}
+
+.portfolio-card:hover .overlay {
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.15) 0%, rgba(0, 0, 0, 0.9) 100%);
+}
+
+.portfolio-card .card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  opacity: 0;
+  transform: translateY(15px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-card:hover .card-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.portfolio-card .card-actions a,
+.portfolio-card .card-actions span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.card-action-preview {
+  background: rgba(59, 130, 246, 0.2);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  color: #60a5fa;
+}
+
+.card-action-preview:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.card-action-visit {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.portfolio-card:hover .card-action-visit {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* ===================================
+   Process Timeline
+   =================================== */
+.process-line {
+  position: absolute;
+  top: 32px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary), #8b5cf6, var(--primary));
+  background-size: 200% 100%;
+  animation: gradientShift 4s ease infinite;
+  z-index: 0;
+}
+
+.process-step {
+  position: relative;
+  z-index: 1;
+}
+
+.process-number {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 auto 16px;
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.35);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.process-number::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(59, 130, 246, 0.3);
+  transition: all 0.4s ease;
+}
+
+.process-step:hover .process-number {
+  transform: scale(1.15);
+  box-shadow: 0 0 50px rgba(59, 130, 246, 0.6);
+}
+
+.process-step:hover .process-number::after {
+  inset: -8px;
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+/* ===================================
+   Testimonials
+   =================================== */
+.testimonial-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+}
+
+.stars {
+  color: #f59e0b;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+/* ===================================
+   FAQ Accordion
+   =================================== */
+.faq-item {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.faq-item:hover {
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.faq-item.active {
+  border-color: rgba(59, 130, 246, 0.35);
+  background: rgba(59, 130, 246, 0.04);
+  box-shadow: 0 8px 40px rgba(59, 130, 246, 0.08);
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 28px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: all 0.3s ease;
+  gap: 16px;
+}
+
+.faq-question:hover { color: var(--primary-light); }
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1), padding 0.5s ease;
+  padding: 0 28px;
+  color: var(--text-secondary);
+  line-height: 1.9;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 300px;
+  padding: 0 28px 22px;
+}
+
+.faq-icon {
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 1.3rem;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(45deg);
+}
+
+/* ===================================
+   Contact Form
+   =================================== */
+.form-input {
+  width: 100%;
+  padding: 16px 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: var(--primary);
+  background: rgba(59, 130, 246, 0.04);
+  box-shadow: 0 0 24px rgba(59, 130, 246, 0.12);
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+/* ===================================
+   Navigation
+   =================================== */
+.nav-link {
+  position: relative;
+  padding: 8px 0;
+  color: var(--text-secondary);
+  transition: color 0.3s ease;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: white;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+  border-radius: 1px;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+.nav-scrolled {
+  background: rgba(10, 15, 26, 0.92) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+/* ===================================
+   Language Switch
+   =================================== */
+.lang-switch {
+  position: relative;
+}
+
+.lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.lang-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 170px;
+  border-radius: 14px;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: rgba(15, 23, 42, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5);
+  z-index: 100;
+}
+
+.lang-switch.active .lang-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 20px;
+  width: 100%;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: none;
+  border: none;
+  font-family: 'Inter', sans-serif;
+}
+
+.lang-btn:hover {
+  background: rgba(59, 130, 246, 0.1);
+  color: white;
+}
+
+.lang-btn.active {
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--primary-light);
+}
+
+/* ===================================
+   Mobile Menu
+   =================================== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(10, 15, 26, 0.98);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  z-index: 998;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobile-menu.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-menu a {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.mobile-menu.active a {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobile-menu.active a:nth-child(1) { transition-delay: 0.1s; }
+.mobile-menu.active a:nth-child(2) { transition-delay: 0.15s; }
+.mobile-menu.active a:nth-child(3) { transition-delay: 0.2s; }
+.mobile-menu.active a:nth-child(4) { transition-delay: 0.25s; }
+.mobile-menu.active a:nth-child(5) { transition-delay: 0.3s; }
+.mobile-menu.active a:nth-child(6) { transition-delay: 0.35s; }
+.mobile-menu.active a:nth-child(7) { transition-delay: 0.4s; }
+
+.mobile-menu a:hover {
+  color: var(--primary-light);
+}
+
+/* Hamburger */
+.hamburger {
+  width: 28px;
+  height: 22px;
+  position: relative;
+  cursor: pointer;
+  display: none;
+  z-index: 1001;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: white;
+  position: absolute;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 2px;
+}
+
+.hamburger span:nth-child(1) { top: 0; }
+.hamburger span:nth-child(2) { top: 50%; transform: translateY(-50%); }
+.hamburger span:nth-child(3) { bottom: 0; }
+
+.hamburger.active span:nth-child(1) {
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.hamburger.active span:nth-child(2) { opacity: 0; }
+
+.hamburger.active span:nth-child(3) {
+  bottom: 50%;
+  transform: translateY(50%) rotate(-45deg);
+}
+
+/* ===================================
+   Floating Action Buttons
+   =================================== */
+.floating-btns {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  z-index: 1000;
+}
+
+.float-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+  text-decoration: none;
+  position: relative;
+}
+
+.float-btn::before {
+  content: attr(data-tooltip);
+  position: absolute;
+  right: calc(100% + 12px);
+  white-space: nowrap;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(8px);
+  transition: all 0.3s ease;
+  pointer-events: none;
+}
+
+.float-btn:hover::before {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+.float-btn:hover {
+  transform: scale(1.12) translateY(-2px);
+}
+
+.float-btn.whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  animation: pulseGlow 3s ease-in-out infinite;
+  --pulse-color: rgba(37, 211, 102, 0.3);
+}
+
+.float-btn.whatsapp:hover {
+  box-shadow: 0 8px 35px rgba(37, 211, 102, 0.5);
+}
+
+.float-btn.call {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.float-btn.call:hover {
+  box-shadow: 0 8px 35px rgba(59, 130, 246, 0.5);
+}
+
+.float-btn.scroll-top {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.float-btn.scroll-top.visible {
+  opacity: 1;
+  pointer-events: all;
+  transform: translateY(0);
+}
+
+.float-btn.scroll-top:hover {
+  box-shadow: 0 8px 35px rgba(99, 102, 241, 0.5);
+}
+
+.float-btn.reviews {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.float-btn.reviews:hover {
+  box-shadow: 0 8px 35px rgba(245, 158, 11, 0.5);
+}
+
+/* ===================================
+   Stats Counter
+   =================================== */
+.stat-card {
+  text-align: center;
+  padding: 24px;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* ===================================
+   Google Maps Placeholder
+   =================================== */
+.map-placeholder {
+  width: 100%;
+  height: 250px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.05));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--text-secondary);
+  overflow: hidden;
+  position: relative;
+}
+
+.map-placeholder i {
+  font-size: 48px;
+  color: var(--primary);
+  opacity: 0.6;
+}
+
+/* ===================================
+   Why Choose Us Feature Cards
+   =================================== */
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+  background: rgba(59, 130, 246, 0.06);
+  border-color: rgba(59, 130, 246, 0.2);
+  transform: translateX(8px);
+}
+
+.feature-check {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: rgba(34, 197, 94, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #22c55e;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-check {
+  background: rgba(34, 197, 94, 0.2);
+  transform: scale(1.1);
+}
+
+/* ===================================
+   Responsive Design
+   =================================== */
+@media (max-width: 1024px) {
+  .process-line {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  .hamburger {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero {
+    min-height: auto;
+    padding-top: 110px;
+    padding-bottom: 60px;
+  }
+
+  .floating-btns {
+    bottom: 18px;
+    right: 18px;
+    gap: 10px;
+  }
+
+  .float-btn {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .float-btn::before {
+    display: none;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .btn-primary,
+  .btn-whatsapp,
+  .btn-outline {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+  }
+
+  .faq-question {
+    padding: 18px 20px;
+    font-size: 0.95rem;
+  }
+
+  .faq-answer {
+    padding: 0 20px;
+  }
+
+  .faq-item.active .faq-answer {
+    padding: 0 20px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 100px;
+    padding-bottom: 40px;
+  }
+
+  .floating-btns {
+    bottom: 14px;
+    right: 14px;
+    gap: 8px;
+  }
+
+  .float-btn {
+    width: 46px;
+    height: 46px;
+    font-size: 18px;
+  }
+}
+
+/* ===================================
+   Utility: Gradient Border
+   =================================== */
+.gradient-border {
+  position: relative;
+}
+
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6, #ec4899);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* ===================================
+   Utility: Tag Badge
+   =================================== */
+.tag-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 100px;
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  color: var(--primary-light);
+  font-size: 0.9rem;
+  font-weight: 500;
+  backdrop-filter: blur(8px);
+}
+
+/* ===================================
+   Print Styles
+   =================================== */
+@media print {
+  .floating-btns,
+  .mobile-menu,
+  .hamburger,
+  .lang-switch {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: #1a1a1a;
+  }
+}
+
+  </style>
+</head>
+
+<body class="font-inter">
+
+  <!-- ============================================= -->
+  <!--  NAVIGATION                                   -->
+  <!-- ============================================= -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: transparent;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 text-white font-extrabold text-xl tracking-tight" id="nav-logo">
+          <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-black text-lg shadow-lg shadow-blue-500/30">V</span>
+          <span>Vijay<span class="text-blue-400">.Leads</span></span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="#services" class="nav-link" data-i18n="navServices">Services</a>
+          <a href="#why-us" class="nav-link" data-i18n="navWhyUs">Why Us</a>
+          <a href="#portfolio" class="nav-link" data-i18n="navPortfolio">Portfolio</a>
+          <a href="#process" class="nav-link" data-i18n="navProcess">Process</a>
+          <a href="#testimonials" class="nav-link" data-i18n="navTestimonials">Reviews</a>
+          <a href="#faq" class="nav-link" data-i18n="navFAQ">FAQ</a>
+          <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+        </div>
+
+        <!-- Right Side: Language Switch + CTA -->
+        <div class="flex items-center gap-4">
+          <!-- Language Switch -->
+          <div class="lang-switch">
+            <button class="lang-toggle" onclick="toggleLangDropdown(event)" aria-label="Switch Language">
+              <span id="currentLangLabel">🇬🇧 EN</span>
+              <i class="fas fa-chevron-down text-xs opacity-60"></i>
+            </button>
+            <div class="lang-dropdown">
+              <button class="lang-btn active" data-lang="en" onclick="switchLanguage('en')">
+                🇬🇧 English
+              </button>
+              <button class="lang-btn" data-lang="kn" onclick="switchLanguage('kn')">
+                🇮🇳 ಕನ್ನಡ
+              </button>
+            </div>
+          </div>
+
+          <!-- CTA Button (Desktop) -->
+          <a href="#contact" class="hidden md:inline-flex btn-primary text-sm !py-3 !px-6">
+            <i class="fab fa-whatsapp"></i>
+            <span data-i18n="btnWhatsApp">WhatsApp Now</span>
+          </a>
+
+          <!-- Hamburger -->
+          <div class="hamburger lg:hidden" onclick="toggleMobileMenu()" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMobileMenu()" data-i18n="navServices">Services</a>
+    <a href="#why-us" onclick="closeMobileMenu()" data-i18n="navWhyUs">Why Us</a>
+    <a href="#portfolio" onclick="closeMobileMenu()" data-i18n="navPortfolio">Portfolio</a>
+    <a href="#process" onclick="closeMobileMenu()" data-i18n="navProcess">Process</a>
+    <a href="#testimonials" onclick="closeMobileMenu()" data-i18n="navTestimonials">Reviews</a>
+    <a href="#faq" onclick="closeMobileMenu()" data-i18n="navFAQ">FAQ</a>
+    <a href="#contact" onclick="closeMobileMenu()" data-i18n="navContact">Contact</a>
+  </div>
+
+  <!-- ============================================= -->
+  <!--  HERO SECTION                                 -->
+  <!-- ============================================= -->
+  <section class="hero" id="hero">
+    <!-- Background Effects -->
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+    </div>
+    <div id="particles"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="max-w-3xl">
+        <!-- Tag -->
+        <div class="animate-on-scroll mb-8">
+          <span class="tag-badge" data-i18n="heroTag">🚀 #1 Website Development Partner for Local Businesses</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="animate-on-scroll text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
+          <span data-i18n="heroTitle">Grow Your Business Online with</span>
+          <br>
+          <span class="gradient-text" data-i18n="heroBrand">Vijay.Leads</span>
+        </h1>
+
+        <!-- Subheading -->
+        <p class="animate-on-scroll text-lg sm:text-xl text-slate-400 mb-10 max-w-2xl leading-relaxed" data-i18n="heroSubtitle">
+          We build fast, SEO-friendly websites that help local businesses attract more customers through Google Search.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="animate-on-scroll flex flex-wrap gap-4">
+          <a href="#contact" class="btn-primary">
+            <i class="fas fa-rocket"></i>
+            <span data-i18n="btnDemo">Get Free Demo</span>
+          </a>
+          <a href="https://wa.me/918546813507?text=Hi%20Vijay.Leads%2C%20I%27m%20interested%20in%20getting%20a%20website%20for%20my%20business.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="btn-whatsapp">
+            <i class="fab fa-whatsapp text-xl"></i>
+            <span data-i18n="btnWhatsApp">WhatsApp Now</span>
+          </a>
+          <a href="tel:+918546813507" class="btn-outline">
+            <i class="fas fa-phone"></i>
+            <span data-i18n="btnCall">Call Now</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!--  STATS BAR                                    -->
+  <!-- ============================================= -->
+  <section id="stats" class="relative z-10 -mt-6 mb-0">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="glass rounded-2xl p-6 sm:p-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="stat-card">
+            <div class="stat-number gradient-text counter" data-target="150" data-suffix="+">0+</div>
+            <div class="text-sm text-slate-400 mt-1" data-i18n="stat1Label">Websites Delivered</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number gradient-text counter" data-target="120" data-suffix="+">0+</div>
+            <div class="text-sm text-slate-400 mt-1" data-i18n="stat2Label">Happy Clients</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number gradient-text counter" data-target="98" data-suffix="%">0%</div>
+            <div class="text-sm text-slate-400 mt-1" data-i18n="stat3Label">Google Indexed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number gradient-text">24/7</div>
+            <div class="text-sm text-slate-400 mt-1" data-i18n="stat4Label">Support</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider my-16 sm:my-20"></div>
+
+  <!-- ============================================= -->
+  <!--  SERVICES SECTION                             -->
+  <!-- ============================================= -->
+  <section id="services" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="servicesTitle">Our Services</h2>
+        <p class="text-slate-400 text-lg" data-i18n="servicesSubtitle">Complete digital solutions for your local business</p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Service 1: Business Website -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-1 service-card">
+          <span class="service-emoji">💼</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(59,130,246,0.15), rgba(99,102,241,0.15));">
+            <i class="fas fa-briefcase text-blue-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service1">Business Website</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service1Desc">Professional websites for all types of businesses with modern design and SEO optimization.</p>
+        </div>
+
+        <!-- Service 2: Agriculture Shop -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-2 service-card">
+          <span class="service-emoji">🌾</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(34,197,94,0.15), rgba(22,163,74,0.15));">
+            <i class="fas fa-seedling text-green-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service2">Agriculture Shop Website</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service2Desc">Showcase your agriculture products, seeds, fertilizers, and farm equipment online.</p>
+        </div>
+
+        <!-- Service 3: Hotel Website -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-3 service-card">
+          <span class="service-emoji">🏨</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(245,158,11,0.15), rgba(217,119,6,0.15));">
+            <i class="fas fa-hotel text-amber-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service3">Hotel Website</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service3Desc">Attract more guests with a stunning hotel website featuring online booking.</p>
+        </div>
+
+        <!-- Service 4: Medical Shop -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-4 service-card">
+          <span class="service-emoji">💊</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(6,182,212,0.15), rgba(14,165,233,0.15));">
+            <i class="fas fa-kit-medical text-cyan-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service4">Medical Shop Website</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service4Desc">Digital presence for pharmacies and medical stores with product catalogs.</p>
+        </div>
+
+        <!-- Service 5: School Website -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-5 service-card">
+          <span class="service-emoji">🎓</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(139,92,246,0.15), rgba(124,58,237,0.15));">
+            <i class="fas fa-graduation-cap text-violet-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service5">School Website</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service5Desc">Modern school websites with admissions, gallery, and event management.</p>
+        </div>
+
+        <!-- Service 6: Google Business Profile -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-6 service-card">
+          <span class="service-emoji">📍</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(239,68,68,0.15), rgba(220,38,38,0.15));">
+            <i class="fab fa-google text-red-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service6">Google Business Profile</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service6Desc">Set up and optimize your Google Business Profile for local search visibility.</p>
+        </div>
+
+        <!-- Service 7: Local SEO -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-1 service-card">
+          <span class="service-emoji">🚀</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(16,185,129,0.15), rgba(5,150,105,0.15));">
+            <i class="fas fa-chart-line text-emerald-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service7">Local SEO</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service7Desc">Rank higher on Google Maps and local search results.</p>
+        </div>
+
+        <!-- Service 8: Domain & Hosting -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-2 service-card">
+          <span class="service-emoji">🌐</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(236,72,153,0.15), rgba(219,39,119,0.15));">
+            <i class="fas fa-server text-pink-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service8">Domain & Hosting</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service8Desc">Reliable domain registration and fast web hosting solutions.</p>
+        </div>
+
+        <!-- Service 9: Website Maintenance -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-3 service-card">
+          <span class="service-emoji">🛠️</span>
+          <div class="service-icon" style="background: linear-gradient(135deg, rgba(251,146,60,0.15), rgba(234,88,12,0.15));">
+            <i class="fas fa-wrench text-orange-400"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2" data-i18n="service9">Website Maintenance</h3>
+          <p class="text-slate-400 text-sm leading-relaxed" data-i18n="service9Desc">Ongoing support, updates, and maintenance for your website.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  WHY CHOOSE US                                -->
+  <!-- ============================================= -->
+  <section id="why-us" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="whyTitle">Why Choose Vijay.Leads</h2>
+        <p class="text-slate-400 text-lg" data-i18n="whySubtitle">We deliver premium websites with features that matter</p>
+      </div>
+
+      <!-- Features Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="feature-card animate-on-scroll animate-delay-1">
+          <div class="feature-check"><i class="fas fa-mobile-screen-button"></i></div>
+          <span class="font-semibold" data-i18n="why1">Mobile Friendly</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-2">
+          <div class="feature-check"><i class="fas fa-magnifying-glass-chart"></i></div>
+          <span class="font-semibold" data-i18n="why2">Google SEO Ready</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-3">
+          <div class="feature-check"><i class="fas fa-bolt"></i></div>
+          <span class="font-semibold" data-i18n="why3">Fast Loading</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-4">
+          <div class="feature-check" style="background: rgba(37,211,102,0.15);"><i class="fab fa-whatsapp"></i></div>
+          <span class="font-semibold" data-i18n="why4">WhatsApp Integration</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-5">
+          <div class="feature-check"><i class="fas fa-map-location-dot"></i></div>
+          <span class="font-semibold" data-i18n="why5">Google Maps Integration</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-6">
+          <div class="feature-check"><i class="fas fa-envelope"></i></div>
+          <span class="font-semibold" data-i18n="why6">Contact Forms</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-1">
+          <div class="feature-check" style="background: rgba(139,92,246,0.15); color: #a78bfa;"><i class="fas fa-palette"></i></div>
+          <span class="font-semibold" data-i18n="why7">Modern Design</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-2">
+          <div class="feature-check" style="background: rgba(59,130,246,0.15); color: #60a5fa;"><i class="fas fa-indian-rupee-sign"></i></div>
+          <span class="font-semibold" data-i18n="why8">Affordable Pricing</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-3">
+          <div class="feature-check" style="background: rgba(245,158,11,0.15); color: #fbbf24;"><i class="fas fa-language"></i></div>
+          <span class="font-semibold" data-i18n="why9">Multi-language Support</span>
+        </div>
+        <div class="feature-card animate-on-scroll animate-delay-4 sm:col-span-2 lg:col-span-3 lg:max-w-sm lg:mx-auto">
+          <div class="feature-check"><i class="fas fa-headset"></i></div>
+          <span class="font-semibold" data-i18n="why10">Free Basic Support</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  PORTFOLIO                                    -->
+  <!-- ============================================= -->
+  <section id="portfolio" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="portfolioTitle">Websites We've Launched</h2>
+        <p class="text-slate-400 text-lg" data-i18n="portfolioSubtitle">Real businesses, now live on Google — our clients love seeing their business go digital</p>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Shri Padmavati Krushi Aushadi Kendra -->
+        <a href="https://shripadmavatiagri.in" target="_blank" rel="noopener" class="portfolio-card animate-on-scroll animate-delay-1">
+          <div class="card-bg" style="background: linear-gradient(135deg, #065f46, #047857, #10b981);">
+            <i class="fas fa-seedling text-white"></i>
+          </div>
+          <span class="live-badge"><span class="live-dot"></span>Live</span>
+          <div class="overlay">
+            <span class="text-xs uppercase tracking-wide text-emerald-300 font-semibold mb-1" data-i18n="port1Tag">Agri / Fertilizer Shop</span>
+            <h4 class="text-white font-bold text-lg" data-i18n="port1">Shri Padmavati Krushi Aushadi Kendra</h4>
+            <p class="text-slate-300 text-xs mt-1 mb-1" data-i18n="port1Loc">M.K. Hubli, Karnataka</p>
+            <div class="card-actions">
+              <span class="card-action-visit">
+                <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                <span data-i18n="portVisit">Visit Website</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Mitra Enterprises -->
+        <a href="https://www.mitrasalhalli.shop/" target="_blank" rel="noopener" class="portfolio-card animate-on-scroll animate-delay-2">
+          <div class="card-bg" style="background: linear-gradient(135deg, #9a3412, #c2410c, #f97316);">
+            <i class="fas fa-truck-fast text-white"></i>
+          </div>
+          <span class="live-badge"><span class="live-dot"></span>Live</span>
+          <div class="overlay">
+            <span class="text-xs uppercase tracking-wide text-orange-300 font-semibold mb-1" data-i18n="port2Tag">Agri Products Wholesaler</span>
+            <h4 class="text-white font-bold text-lg" data-i18n="port2">Mitra Enterprises</h4>
+            <p class="text-slate-300 text-xs mt-1 mb-1" data-i18n="port2Loc">Salhalli, Karnataka</p>
+            <div class="card-actions">
+              <span class="card-action-visit">
+                <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                <span data-i18n="portVisit">Visit Website</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Expert Navodaya Coaching Center -->
+        <a href="https://www.expertnavodaya.online/" target="_blank" rel="noopener" class="portfolio-card animate-on-scroll animate-delay-3">
+          <div class="card-bg" style="background: linear-gradient(135deg, #3730a3, #4f46e5, #818cf8);">
+            <i class="fas fa-graduation-cap text-white"></i>
+          </div>
+          <span class="live-badge"><span class="live-dot"></span>Live</span>
+          <div class="overlay">
+            <span class="text-xs uppercase tracking-wide text-indigo-300 font-semibold mb-1" data-i18n="port3Tag">Coaching Center</span>
+            <h4 class="text-white font-bold text-lg" data-i18n="port3">Expert Navodaya Coaching Center</h4>
+            <p class="text-slate-300 text-xs mt-1 mb-1" data-i18n="port3Loc">M.K. Hubli, Karnataka</p>
+            <div class="card-actions">
+              <span class="card-action-visit">
+                <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                <span data-i18n="portVisit">Visit Website</span>
+              </span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- Trust line -->
+      <p class="text-center text-slate-400 text-sm mt-10 animate-on-scroll" data-i18n="portfolioNote">
+        ✨ These are real, live client websites — click any card to visit it. More launches coming soon!
+      </p>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  PROCESS                                      -->
+  <!-- ============================================= -->
+  <section id="process" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="processTitle">Our Process</h2>
+        <p class="text-slate-400 text-lg" data-i18n="processSubtitle">Simple 6-step process to get your website live</p>
+      </div>
+
+      <!-- Process Steps -->
+      <div class="relative">
+        <div class="process-line hidden lg:block"></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-8 items-start">
+
+          <div class="process-step text-center animate-on-scroll animate-delay-1">
+            <div class="process-number">1</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc1">Contact Us</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc1Desc">Reach out via WhatsApp, call, or form</p>
+          </div>
+
+          <div class="process-step text-center animate-on-scroll animate-delay-2">
+            <div class="process-number">2</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc2">Discuss Requirements</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc2Desc">We understand your business needs</p>
+          </div>
+
+          <div class="process-step text-center animate-on-scroll animate-delay-3">
+            <div class="process-number">3</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc3">Design Website</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc3Desc">Our team creates your custom design</p>
+          </div>
+
+          <div class="process-step text-center animate-on-scroll animate-delay-4">
+            <div class="process-number">4</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc4">Review</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc4Desc">You review and suggest changes</p>
+          </div>
+
+          <div class="process-step text-center animate-on-scroll animate-delay-5">
+            <div class="process-number">5</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc5">Launch</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc5Desc">Your website goes live!</p>
+          </div>
+
+          <div class="process-step text-center animate-on-scroll animate-delay-6">
+            <div class="process-number">6</div>
+            <h4 class="font-bold text-sm mb-1" data-i18n="proc6">Google Indexing</h4>
+            <p class="text-slate-500 text-xs" data-i18n="proc6Desc">We submit to Google for visibility</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  TESTIMONIALS                                 -->
+  <!-- ============================================= -->
+  <section id="testimonials" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="testimonialsTitle">What Our Clients Say</h2>
+        <p class="text-slate-400 text-lg" data-i18n="testimonialsSubtitle">Trusted by local businesses across Karnataka</p>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Testimonial 1 -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-1">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-slate-300 leading-relaxed mb-6 italic" data-i18n="test1Text">
+            "Vijay.Leads built an amazing website for my agriculture shop. Now customers find me on Google and my sales have increased by 40%!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #065f46, #10b981);">RK</div>
+            <div>
+              <h4 class="font-bold" data-i18n="test1Name">Rajesh Kumar</h4>
+              <p class="text-sm text-slate-400" data-i18n="test1Role">Agriculture Store Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-2">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-slate-300 leading-relaxed mb-6 italic" data-i18n="test2Text">
+            "Very professional work! My medical store website looks great and loads fast. The WhatsApp integration helps me get orders directly."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #155e75, #22d3ee);">PS</div>
+            <div>
+              <h4 class="font-bold" data-i18n="test2Name">Dr. Priya Sharma</h4>
+              <p class="text-sm text-slate-400" data-i18n="test2Role">Medical Store Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-3">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-slate-300 leading-relaxed mb-6 italic" data-i18n="test3Text">
+            "Our restaurant website looks beautiful. The Google Maps integration has brought many new customers. Highly recommended!"
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #991b1b, #f87171);">MF</div>
+            <div>
+              <h4 class="font-bold" data-i18n="test3Name">Mohammed Farhan</h4>
+              <p class="text-sm text-slate-400" data-i18n="test3Role">Restaurant Owner</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 4 -->
+        <div class="glass-card p-7 animate-on-scroll animate-delay-4">
+          <div class="stars mb-4">★★★★★</div>
+          <p class="text-slate-300 leading-relaxed mb-6 italic" data-i18n="test4Text">
+            "I'm very happy with my boutique website. The design is modern and my customers love browsing my collection online."
+          </p>
+          <div class="flex items-center gap-4">
+            <div class="testimonial-avatar" style="background: linear-gradient(135deg, #86198f, #e879f9);">LD</div>
+            <div>
+              <h4 class="font-bold" data-i18n="test4Name">Lakshmi Devi</h4>
+              <p class="text-sm text-slate-400" data-i18n="test4Role">Boutique Owner</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  FAQ                                          -->
+  <!-- ============================================= -->
+  <section id="faq" class="py-20 sm:py-28">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="faqTitle">Frequently Asked Questions</h2>
+        <p class="text-slate-400 text-lg" data-i18n="faqSubtitle">Got questions? We have answers</p>
+      </div>
+
+      <!-- FAQ Items -->
+      <div class="space-y-4">
+        <div class="faq-item animate-on-scroll animate-delay-1" id="faq1">
+          <div class="faq-question" onclick="toggleFAQ('faq1')">
+            <span data-i18n="faq1Q">Why does my business need a website?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-answer" data-i18n="faq1A">
+            A website helps your business get found on Google, build credibility, attract new customers, and grow your revenue. In today's digital world, customers search online before visiting a shop. Having a website ensures they find you first.
+          </div>
+        </div>
+
+        <div class="faq-item animate-on-scroll animate-delay-2" id="faq2">
+          <div class="faq-question" onclick="toggleFAQ('faq2')">
+            <span data-i18n="faq2Q">How many days will it take?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-answer" data-i18n="faq2A">
+            A standard business website takes 5-7 working days. Complex websites with custom features may take 10-15 days. We ensure quality at every step.
+          </div>
+        </div>
+
+        <div class="faq-item animate-on-scroll animate-delay-3" id="faq3">
+          <div class="faq-question" onclick="toggleFAQ('faq3')">
+            <span data-i18n="faq3Q">Do you provide domain and hosting?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-answer" data-i18n="faq3A">
+            Yes! We provide complete domain registration and reliable hosting as part of our packages. Everything is handled by us.
+          </div>
+        </div>
+
+        <div class="faq-item animate-on-scroll animate-delay-4" id="faq4">
+          <div class="faq-question" onclick="toggleFAQ('faq4')">
+            <span data-i18n="faq4Q">Will my website appear on Google?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-answer" data-i18n="faq4A">
+            Absolutely! All our websites are SEO-optimized and we submit them to Google for indexing. We also help you set up Google Business Profile for better local visibility.
+          </div>
+        </div>
+
+        <div class="faq-item animate-on-scroll animate-delay-5" id="faq5">
+          <div class="faq-question" onclick="toggleFAQ('faq5')">
+            <span data-i18n="faq5Q">Can I update it later?</span>
+            <i class="fas fa-plus faq-icon"></i>
+          </div>
+          <div class="faq-answer" data-i18n="faq5A">
+            Yes, we provide easy content management and ongoing support. You can request updates anytime, and we also offer maintenance packages for regular updates.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- ============================================= -->
+  <!--  CONTACT SECTION                              -->
+  <!-- ============================================= -->
+  <section id="contact" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto mb-16 animate-on-scroll">
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold mb-4" data-i18n="contactTitle">Get In Touch</h2>
+        <p class="text-slate-400 text-lg" data-i18n="contactSubtitle">Ready to grow your business online? Contact us today!</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+        <!-- Contact Form -->
+        <div class="glass-card p-8 animate-on-scroll from-left">
+          <form onsubmit="handleContactForm(event)" id="contactForm">
+            <div class="space-y-5">
+              <div>
+                <input type="text" id="contactFormName" class="form-input" placeholder="Your Name" data-i18n="contactName" required>
+              </div>
+              <div>
+                <input type="tel" id="contactFormPhone" class="form-input" placeholder="Phone Number" data-i18n="contactPhone" required>
+              </div>
+              <div>
+                <input type="text" id="contactFormBusiness" class="form-input" placeholder="Business Name" data-i18n="contactBusiness">
+              </div>
+              <div>
+                <textarea id="contactFormMessage" class="form-input" rows="4" placeholder="Your Message" data-i18n="contactMessage"></textarea>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <button type="submit" class="btn-primary flex-1 justify-center">
+                  <i class="fas fa-paper-plane"></i>
+                  <span data-i18n="contactSend">Send Inquiry</span>
+                </button>
+                <a href="https://wa.me/918546813507?text=Hi%20Vijay.Leads%2C%20I%27m%20interested%20in%20getting%20a%20website%20for%20my%20business.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="btn-whatsapp flex-1 justify-center">
+                  <i class="fab fa-whatsapp text-xl"></i>
+                  <span data-i18n="contactWhatsApp">WhatsApp</span>
+                </a>
+                <a href="tel:+918546813507" class="btn-outline flex-1 justify-center">
+                  <i class="fas fa-phone"></i>
+                  <span data-i18n="contactCall">Call Us</span>
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Contact Info & Map -->
+        <div class="animate-on-scroll from-right">
+          <!-- Contact Info Card -->
+          <div class="glass-card p-8 mb-6">
+            <h3 class="text-xl font-bold mb-6" data-i18n="contactInfoTitle">Contact Information</h3>
+            <div class="space-y-5">
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-building text-blue-400"></i>
+                </div>
+                <div>
+                  <div class="font-semibold">Vijay.Leads</div>
+                  <div class="text-sm text-slate-400" data-i18n="contactAddress">Karnataka, India</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-green-500/10 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-envelope text-green-400"></i>
+                </div>
+                <div>
+                  <div class="font-semibold" data-i18n="contactEmail">info@vijayleads.com</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-phone text-emerald-400"></i>
+                </div>
+                <div>
+                  <a href="tel:+918546813507" class="font-semibold hover:text-emerald-400 transition-colors">+91 85468 13507</a>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center flex-shrink-0">
+                  <i class="fas fa-clock text-purple-400"></i>
+                </div>
+                <div>
+                  <div class="font-semibold" data-i18n="contactAvail">Available 7 days a week</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Placeholder -->
+          <div class="map-placeholder">
+            <i class="fas fa-map-location-dot"></i>
+            <span class="text-sm" data-i18n="contactMapLabel">Google Maps Location</span>
+            <span class="text-xs text-slate-500">Karnataka, India</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!--  FOOTER                                       -->
+  <!-- ============================================= -->
+  <footer class="border-t border-white/5 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+        <!-- Brand Column -->
+        <div class="lg:col-span-2">
+          <a href="#" class="flex items-center gap-2 text-white font-extrabold text-xl mb-4">
+            <span class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-black text-lg shadow-lg shadow-blue-500/30">V</span>
+            <span>Vijay<span class="text-blue-400">.Leads</span></span>
+          </a>
+          <p class="text-blue-400 font-semibold mb-2" data-i18n="footerTagline">Digital Partner for Local Businesses</p>
+          <p class="text-slate-400 text-sm italic mb-6" data-i18n="footerMission">"Helping Local Businesses Grow Online."</p>
+          <div class="flex gap-3">
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-500/30 hover:bg-blue-500/10 transition-all" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-500/30 hover:bg-blue-500/10 transition-all" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-green-400 hover:border-green-500/30 hover:bg-green-500/10 transition-all" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-slate-400 hover:text-blue-400 hover:border-blue-500/30 hover:bg-blue-500/10 transition-all" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-bold text-white mb-5" data-i18n="footerQuickLinks">Quick Links</h4>
+          <ul class="space-y-3">
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="navServices">Services</a></li>
+            <li><a href="#portfolio" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="navPortfolio">Portfolio</a></li>
+            <li><a href="#testimonials" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="navTestimonials">Reviews</a></li>
+            <li><a href="#faq" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="navFAQ">FAQ</a></li>
+            <li><a href="#contact" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="font-bold text-white mb-5" data-i18n="footerServicesTitle">Services</h4>
+          <ul class="space-y-3">
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="service1">Business Website</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="service2">Agriculture Shop Website</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="service3">Hotel Website</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="service7">Local SEO</a></li>
+            <li><a href="#services" class="text-slate-400 hover:text-blue-400 text-sm transition-colors" data-i18n="service8">Domain & Hosting</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="border-t border-white/5 pt-8 text-center">
+        <p class="text-slate-500 text-sm" data-i18n="footerCopyright">© 2026 Vijay.Leads. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================= -->
+  <!--  FLOATING ACTION BUTTONS                      -->
+  <!-- ============================================= -->
+  <div class="floating-btns">
+    <a href="https://wa.me/918546813507?text=Hi%20Vijay.Leads%2C%20I%27m%20interested%20in%20getting%20a%20website%20for%20my%20business.%20Please%20share%20more%20details." target="_blank" rel="noopener" class="float-btn whatsapp" data-tooltip="WhatsApp" aria-label="WhatsApp Chat">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+918546813507" class="float-btn call" data-tooltip="Call Now" aria-label="Call Us">
+      <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://g.page/vijayleads/review" target="_blank" rel="noopener" class="float-btn reviews" data-tooltip="Google Reviews" aria-label="Google Reviews">
+      <i class="fas fa-star"></i>
+    </a>
+    <button class="float-btn scroll-top" data-tooltip="Back to Top" onclick="scrollToTop()" aria-label="Scroll to Top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <!-- ============================================= -->
+  <!--  SCRIPTS                                      -->
+  <!-- ============================================= -->
+  <script>
+/* =============================================
+   Vijay.Leads – Premium Landing Page
+   JavaScript – Interactivity & Translations
+   ============================================= */
+
+// =============================================
+//  Translation Data
+// =============================================
+const translations = {
+  en: {
+    // Navigation
+    navServices: 'Services',
+    navWhyUs: 'Why Us',
+    navPortfolio: 'Portfolio',
+    navProcess: 'Process',
+    navTestimonials: 'Reviews',
+    navFAQ: 'FAQ',
+    navContact: 'Contact',
+
+    // Hero
+    heroTag: '🚀 #1 Website Development Partner for Local Businesses',
+    heroTitle: 'Grow Your Business Online with',
+    heroBrand: 'Vijay.Leads',
+    heroSubtitle: 'We build fast, SEO-friendly websites that help local businesses attract more customers through Google Search.',
+    btnDemo: 'Get Free Demo',
+    btnWhatsApp: 'WhatsApp Now',
+    btnCall: 'Call Now',
+
+    // Stats
+    stat1Label: 'Websites Delivered',
+    stat2Label: 'Happy Clients',
+    stat3Label: 'Google Indexed',
+    stat4Label: 'Support',
+
+    // Services
+    servicesTitle: 'Our Services',
+    servicesSubtitle: 'Complete digital solutions for your local business',
+    service1: 'Business Website',
+    service1Desc: 'Professional websites for all types of businesses with modern design and SEO optimization.',
+    service2: 'Agriculture Shop Website',
+    service2Desc: 'Showcase your agriculture products, seeds, fertilizers, and farm equipment online.',
+    service3: 'Hotel Website',
+    service3Desc: 'Attract more guests with a stunning hotel website featuring online booking.',
+    service4: 'Medical Shop Website',
+    service4Desc: 'Digital presence for pharmacies and medical stores with product catalogs.',
+    service5: 'School Website',
+    service5Desc: 'Modern school websites with admissions, gallery, and event management.',
+    service6: 'Google Business Profile',
+    service6Desc: 'Set up and optimize your Google Business Profile for local search visibility.',
+    service7: 'Local SEO',
+    service7Desc: 'Rank higher on Google Maps and local search results.',
+    service8: 'Domain & Hosting',
+    service8Desc: 'Reliable domain registration and fast web hosting solutions.',
+    service9: 'Website Maintenance',
+    service9Desc: 'Ongoing support, updates, and maintenance for your website.',
+
+    // Why Choose Us
+    whyTitle: 'Why Choose Vijay.Leads',
+    whySubtitle: 'We deliver premium websites with features that matter',
+    why1: 'Mobile Friendly',
+    why2: 'Google SEO Ready',
+    why3: 'Fast Loading',
+    why4: 'WhatsApp Integration',
+    why5: 'Google Maps Integration',
+    why6: 'Contact Forms',
+    why7: 'Modern Design',
+    why8: 'Affordable Pricing',
+    why9: 'Multi-language Support',
+    why10: 'Free Basic Support',
+
+    // Portfolio
+    portfolioTitle: 'Websites We\'ve Launched',
+    portfolioSubtitle: 'Real businesses, now live on Google — our clients love seeing their business go digital',
+    port1: 'Shri Padmavati Krushi Aushadi Kendra',
+    port1Tag: 'Agri / Fertilizer Shop',
+    port1Loc: 'M.K. Hubli, Karnataka',
+    port2: 'Mitra Enterprises',
+    port2Tag: 'Agri Products Wholesaler',
+    port2Loc: 'Salhalli, Karnataka',
+    port3: 'Expert Navodaya Coaching Center',
+    port3Tag: 'Coaching Center',
+    port3Loc: 'M.K. Hubli, Karnataka',
+    portVisit: 'Visit Website',
+    portfolioNote: '✨ These are real, live client websites — click any card to visit it. More launches coming soon!',
+
+    // Process
+    processTitle: 'Our Process',
+    processSubtitle: 'Simple 6-step process to get your website live',
+    proc1: 'Contact Us',
+    proc1Desc: 'Reach out via WhatsApp, call, or form',
+    proc2: 'Discuss Requirements',
+    proc2Desc: 'We understand your business needs',
+    proc3: 'Design Website',
+    proc3Desc: 'Our team creates your custom design',
+    proc4: 'Review',
+    proc4Desc: 'You review and suggest changes',
+    proc5: 'Launch',
+    proc5Desc: 'Your website goes live!',
+    proc6: 'Google Indexing',
+    proc6Desc: 'We submit to Google for visibility',
+
+    // Testimonials
+    testimonialsTitle: 'What Our Clients Say',
+    testimonialsSubtitle: 'Trusted by local businesses across Karnataka',
+    test1Name: 'Rajesh Kumar',
+    test1Role: 'Agriculture Store Owner',
+    test1Text: 'Vijay.Leads built an amazing website for my agriculture shop. Now customers find me on Google and my sales have increased by 40%!',
+    test2Name: 'Dr. Priya Sharma',
+    test2Role: 'Medical Store Owner',
+    test2Text: 'Very professional work! My medical store website looks great and loads fast. The WhatsApp integration helps me get orders directly.',
+    test3Name: 'Mohammed Farhan',
+    test3Role: 'Restaurant Owner',
+    test3Text: 'Our restaurant website looks beautiful. The Google Maps integration has brought many new customers. Highly recommended!',
+    test4Name: 'Lakshmi Devi',
+    test4Role: 'Boutique Owner',
+    test4Text: 'I\'m very happy with my boutique website. The design is modern and my customers love browsing my collection online.',
+
+    // FAQ
+    faqTitle: 'Frequently Asked Questions',
+    faqSubtitle: 'Got questions? We have answers',
+    faq1Q: 'Why does my business need a website?',
+    faq1A: 'A website helps your business get found on Google, build credibility, attract new customers, and grow your revenue. In today\'s digital world, customers search online before visiting a shop. Having a website ensures they find you first.',
+    faq2Q: 'How many days will it take?',
+    faq2A: 'A standard business website takes 5-7 working days. Complex websites with custom features may take 10-15 days. We ensure quality at every step.',
+    faq3Q: 'Do you provide domain and hosting?',
+    faq3A: 'Yes! We provide complete domain registration and reliable hosting as part of our packages. Everything is handled by us.',
+    faq4Q: 'Will my website appear on Google?',
+    faq4A: 'Absolutely! All our websites are SEO-optimized and we submit them to Google for indexing. We also help you set up Google Business Profile for better local visibility.',
+    faq5Q: 'Can I update it later?',
+    faq5A: 'Yes, we provide easy content management and ongoing support. You can request updates anytime, and we also offer maintenance packages for regular updates.',
+
+    // Contact
+    contactTitle: 'Get In Touch',
+    contactSubtitle: 'Ready to grow your business online? Contact us today!',
+    contactName: 'Your Name',
+    contactPhone: 'Phone Number',
+    contactBusiness: 'Business Name',
+    contactMessage: 'Your Message',
+    contactSend: 'Send Inquiry',
+    contactWhatsApp: 'WhatsApp',
+    contactCall: 'Call Us',
+    contactInfoTitle: 'Contact Information',
+    contactAddress: 'Karnataka, India',
+    contactEmail: 'info@vijayleads.com',
+    contactAvail: 'Available 7 days a week',
+    contactMapLabel: 'Google Maps Location',
+
+    // Footer
+    footerTagline: 'Digital Partner for Local Businesses',
+    footerMission: 'Helping Local Businesses Grow Online.',
+    footerQuickLinks: 'Quick Links',
+    footerServicesTitle: 'Services',
+    footerCopyright: '© 2026 Vijay.Leads. All rights reserved.'
+  },
+
+  kn: {
+    // Navigation
+    navServices: 'ಸೇವೆಗಳು',
+    navWhyUs: 'ನಮ್ಮನ್ನು ಆಯ್ಕೆ',
+    navPortfolio: 'ಪೋರ್ಟ್ಫೋಲಿಯೋ',
+    navProcess: 'ಪ್ರಕ್ರಿಯೆ',
+    navTestimonials: 'ವಿಮರ್ಶೆಗಳು',
+    navFAQ: 'FAQ',
+    navContact: 'ಸಂಪರ್ಕ',
+
+    // Hero
+    heroTag: '🚀 ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಗಳಿಗೆ #1 ವೆಬ್ಸೈಟ್ ಡೆವಲಪ್ಮೆಂಟ್ ಪಾಲುದಾರ',
+    heroTitle: 'ನಿಮ್ಮ ವ್ಯಾಪಾರವನ್ನು ಆನ್ಲೈನ್ನಲ್ಲಿ ಬೆಳೆಸಿರಿ –',
+    heroBrand: 'Vijay.Leads',
+    heroSubtitle: 'Google ಹುಡುಕಾಟದ ಮೂಲಕ ಹೆಚ್ಚು ಗ್ರಾಹಕರನ್ನು ಆಕರ್ಷಿಸಲು ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಗಳಿಗೆ ಸಹಾಯ ಮಾಡುವ ವೇಗದ, SEO-ಸ್ನೇಹಿ ವೆಬ್ಸೈಟ್‌ಗಳನ್ನು ನಾವು ನಿರ್ಮಿಸುತ್ತೇವೆ.',
+    btnDemo: 'ಉಚಿತ ಡೆಮೋ ಪಡೆಯಿರಿ',
+    btnWhatsApp: 'WhatsApp ಈಗ',
+    btnCall: 'ಈಗ ಕರೆ ಮಾಡಿ',
+
+    // Stats
+    stat1Label: 'ವೆಬ್ಸೈಟ್‌ಗಳು ವಿತರಿಸಲಾಗಿದೆ',
+    stat2Label: 'ಸಂತೋಷ ಗ್ರಾಹಕರು',
+    stat3Label: 'Google ಇಂಡೆಕ್ಸ್',
+    stat4Label: 'ಬೆಂಬಲ',
+
+    // Services
+    servicesTitle: 'ನಮ್ಮ ಸೇವೆಗಳು',
+    servicesSubtitle: 'ನಿಮ್ಮ ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಕ್ಕೆ ಸಂಪೂರ್ಣ ಡಿಜಿಟಲ್ ಪರಿಹಾರಗಳು',
+    service1: 'ವ್ಯಾಪಾರ ವೆಬ್ಸೈಟ್',
+    service1Desc: 'ಆಧುನಿಕ ವಿನ್ಯಾಸ ಮತ್ತು SEO ಆಪ್ಟಿಮೈಸೇಶನ್ ಹೊಂದಿರುವ ಎಲ್ಲಾ ರೀತಿಯ ವ್ಯಾಪಾರಗಳಿಗೆ ವೃತ್ತಿಪರ ವೆಬ್ಸೈಟ್‌ಗಳು.',
+    service2: 'ಕೃಷಿ ಅಂಗಡಿ ವೆಬ್ಸೈಟ್',
+    service2Desc: 'ನಿಮ್ಮ ಕೃಷಿ ಉತ್ಪನ್ನಗಳು, ಬೀಜಗಳು, ರಸಗೊಬ್ಬರಗಳು ಮತ್ತು ಕೃಷಿ ಸಲಕರಣೆಗಳನ್ನು ಆನ್ಲೈನ್ನಲ್ಲಿ ಪ್ರದರ್ಶಿಸಿ.',
+    service3: 'ಹೋಟೆಲ್ ವೆಬ್ಸೈಟ್',
+    service3Desc: 'ಆನ್ಲೈನ್ ಬುಕಿಂಗ್ ಹೊಂದಿರುವ ಅದ್ಭುತ ಹೋಟೆಲ್ ವೆಬ್ಸೈಟ್ ಮೂಲಕ ಹೆಚ್ಚು ಅತಿಥಿಗಳನ್ನು ಆಕರ್ಷಿಸಿ.',
+    service4: 'ಮೆಡಿಕಲ್ ಅಂಗಡಿ ವೆಬ್ಸೈಟ್',
+    service4Desc: 'ಉತ್ಪನ್ನ ಕ್ಯಾಟಲಾಗ್‌ಗಳೊಂದಿಗೆ ಔಷಧ ಅಂಗಡಿಗಳಿಗೆ ಡಿಜಿಟಲ್ ಉಪಸ್ಥಿತಿ.',
+    service5: 'ಶಾಲಾ ವೆಬ್ಸೈಟ್',
+    service5Desc: 'ಪ್ರವೇಶ, ಗ್ಯಾಲರಿ ಮತ್ತು ಈವೆಂಟ್ ನಿರ್ವಹಣೆ ಹೊಂದಿರುವ ಆಧುನಿಕ ಶಾಲಾ ವೆಬ್ಸೈಟ್.',
+    service6: 'Google Business Profile',
+    service6Desc: 'ಸ್ಥಳೀಯ ಹುಡುಕಾಟ ಗೋಚರತೆಗಾಗಿ ನಿಮ್ಮ Google Business Profile ಅನ್ನು ಹೊಂದಿಸಿ ಮತ್ತು ಆಪ್ಟಿಮೈಜ್ ಮಾಡಿ.',
+    service7: 'Local SEO',
+    service7Desc: 'Google Maps ಮತ್ತು ಸ್ಥಳೀಯ ಹುಡುಕಾಟ ಫಲಿತಾಂಶಗಳಲ್ಲಿ ಉನ್ನತ ಸ್ಥಾನ ಪಡೆಯಿರಿ.',
+    service8: 'ಡೊಮೇನ್ ಮತ್ತು ಹೋಸ್ಟಿಂಗ್',
+    service8Desc: 'ವಿಶ್ವಾಸಾರ್ಹ ಡೊಮೇನ್ ನೋಂದಣಿ ಮತ್ತು ವೇಗದ ವೆಬ್ ಹೋಸ್ಟಿಂಗ್ ಪರಿಹಾರಗಳು.',
+    service9: 'ವೆಬ್ಸೈಟ್ ನಿರ್ವಹಣೆ',
+    service9Desc: 'ನಿಮ್ಮ ವೆಬ್ಸೈಟ್ಗೆ ನಿರಂತರ ಬೆಂಬಲ, ನವೀಕರಣಗಳು ಮತ್ತು ನಿರ್ವಹಣೆ.',
+
+    // Why Choose Us
+    whyTitle: 'Vijay.Leads ಅನ್ನು ಏಕೆ ಆಯ್ಕೆ ಮಾಡಬೇಕು',
+    whySubtitle: 'ಮುಖ್ಯವಾದ ವೈಶಿಷ್ಟ್ಯಗಳೊಂದಿಗೆ ಪ್ರೀಮಿಯಂ ವೆಬ್ಸೈಟ್‌ಗಳನ್ನು ನಾವು ನೀಡುತ್ತೇವೆ',
+    why1: 'ಮೊಬೈಲ್ ಸ್ನೇಹಿ',
+    why2: 'Google SEO ಸಿದ್ಧ',
+    why3: 'ವೇಗ ಲೋಡಿಂಗ್',
+    why4: 'WhatsApp ಸಂಯೋಜನೆ',
+    why5: 'Google Maps ಸಂಯೋಜನೆ',
+    why6: 'ಸಂಪರ್ಕ ಫಾರ್ಮ್‌ಗಳು',
+    why7: 'ಆಧುನಿಕ ವಿನ್ಯಾಸ',
+    why8: 'ಕೈಗೆಟುಕುವ ಬೆಲೆ',
+    why9: 'ಬಹು-ಭಾಷಾ ಬೆಂಬಲ',
+    why10: 'ಉಚಿತ ಮೂಲ ಬೆಂಬಲ',
+
+    // Portfolio
+    portfolioTitle: 'ನಾವು ಪ್ರಾರಂಭಿಸಿದ ವೆಬ್ಸೈಟ್‌ಗಳು',
+    portfolioSubtitle: 'ನಿಜವಾದ ವ್ಯಾಪಾರಗಳು, ಈಗ Google ನಲ್ಲಿ ಲೈವ್ ಆಗಿವೆ',
+    port1: 'ಶ್ರೀ ಪದ್ಮಾವತಿ ಕೃಷಿ ಔಷಧಿ ಕೇಂದ್ರ',
+    port1Tag: 'ಕೃಷಿ / ಗೊಬ್ಬರ ಅಂಗಡಿ',
+    port1Loc: 'ಎಂ.ಕೆ. ಹುಬ್ಲಿ, ಕರ್ನಾಟಕ',
+    port2: 'ಮಿತ್ರ ಎಂಟರ್‌ಪ್ರೈಸಸ್',
+    port2Tag: 'ಕೃಷಿ ಉತ್ಪನ್ನ ಸಗಟು ವ್ಯಾಪಾರಿ',
+    port2Loc: 'ಸಲಹಳ್ಳಿ, ಕರ್ನಾಟಕ',
+    port3: 'ಎಕ್ಸ್‌ಪರ್ಟ್ ನವೋದಯ ಕೋಚಿಂಗ್ ಸೆಂಟರ್',
+    port3Tag: 'ಕೋಚಿಂಗ್ ಸೆಂಟರ್',
+    port3Loc: 'ಎಂ.ಕೆ. ಹುಬ್ಲಿ, ಕರ್ನಾಟಕ',
+    portVisit: 'ವೆಬ್ಸೈಟ್ ಭೇಟಿ',
+    portfolioNote: '✨ ಇವು ನಿಜವಾದ, ಲೈವ್ ಆಗಿರುವ ಗ್ರಾಹಕರ ವೆಬ್‌ಸೈಟ್‌ಗಳು — ಭೇಟಿ ನೀಡಲು ಯಾವುದೇ ಕಾರ್ಡ್ ಕ್ಲಿಕ್ ಮಾಡಿ.',
+
+    // Process
+    processTitle: 'ನಮ್ಮ ಪ್ರಕ್ರಿಯೆ',
+    processSubtitle: 'ನಿಮ್ಮ ವೆಬ್ಸೈಟ್ ಅನ್ನು ಲೈವ್ ಮಾಡಲು ಸರಳ 6-ಹಂತದ ಪ್ರಕ್ರಿಯೆ',
+    proc1: 'ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ',
+    proc1Desc: 'WhatsApp, ಕರೆ ಅಥವಾ ಫಾರ್ಮ್ ಮೂಲಕ ಸಂಪರ್ಕಿಸಿ',
+    proc2: 'ಅವಶ್ಯಕತೆಗಳನ್ನು ಚರ್ಚಿಸಿ',
+    proc2Desc: 'ನಿಮ್ಮ ವ್ಯಾಪಾರದ ಅಗತ್ಯಗಳನ್ನು ನಾವು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುತ್ತೇವೆ',
+    proc3: 'ವೆಬ್ಸೈಟ್ ವಿನ್ಯಾಸ',
+    proc3Desc: 'ನಮ್ಮ ತಂಡ ನಿಮ್ಮ ಕಸ್ಟಮ್ ವಿನ್ಯಾಸವನ್ನು ರಚಿಸುತ್ತದೆ',
+    proc4: 'ವಿಮರ್ಶೆ',
+    proc4Desc: 'ನೀವು ವಿಮರ್ಶಿಸಿ ಬದಲಾವಣೆಗಳನ್ನು ಸೂಚಿಸಿ',
+    proc5: 'ಲಾಂಚ್',
+    proc5Desc: 'ನಿಮ್ಮ ವೆಬ್ಸೈಟ್ ಲೈವ್ ಆಗುತ್ತದೆ!',
+    proc6: 'Google ಇಂಡೆಕ್ಸಿಂಗ್',
+    proc6Desc: 'ಗೋಚರತೆಗಾಗಿ ನಾವು Google ಗೆ ಸಲ್ಲಿಸುತ್ತೇವೆ',
+
+    // Testimonials
+    testimonialsTitle: 'ನಮ್ಮ ಗ್ರಾಹಕರು ಹೇಳುತ್ತಾರೆ',
+    testimonialsSubtitle: 'ಕರ್ನಾಟಕದಾದ್ಯಂತ ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಗಳಿಂದ ವಿಶ್ವಾಸಾರ್ಹ',
+    test1Name: 'ರಾಜೇಶ್ ಕುಮಾರ್',
+    test1Role: 'ಕೃಷಿ ಅಂಗಡಿ ಮಾಲೀಕ',
+    test1Text: 'Vijay.Leads ನನ್ನ ಕೃಷಿ ಅಂಗಡಿಗೆ ಅದ್ಭುತ ವೆಬ್ಸೈಟ್ ನಿರ್ಮಿಸಿದರು. ಈಗ ಗ್ರಾಹಕರು Google ನಲ್ಲಿ ನನ್ನನ್ನು ಕಂಡುಕೊಳ್ಳುತ್ತಾರೆ ಮತ್ತು ನನ್ನ ಮಾರಾಟ 40% ಹೆಚ್ಚಾಗಿದೆ!',
+    test2Name: 'ಡಾ. ಪ್ರಿಯಾ ಶರ್ಮಾ',
+    test2Role: 'ಮೆಡಿಕಲ್ ಅಂಗಡಿ ಮಾಲೀಕ',
+    test2Text: 'ಬಹಳ ವೃತ್ತಿಪರ ಕೆಲಸ! ನನ್ನ ಮೆಡಿಕಲ್ ಅಂಗಡಿ ವೆಬ್ಸೈಟ್ ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತದೆ ಮತ್ತು ವೇಗವಾಗಿ ಲೋಡ್ ಆಗುತ್ತದೆ.',
+    test3Name: 'ಮೊಹಮ್ಮದ್ ಫರ್ಹಾನ್',
+    test3Role: 'ರೆಸ್ಟೋರೆಂಟ್ ಮಾಲೀಕ',
+    test3Text: 'ನಮ್ಮ ರೆಸ್ಟೋರೆಂಟ್ ವೆಬ್ಸೈಟ್ ಸುಂದರವಾಗಿ ಕಾಣುತ್ತದೆ. Google Maps ಸಂಯೋಜನೆ ಅನೇಕ ಹೊಸ ಗ್ರಾಹಕರನ್ನು ತಂದಿದೆ. ಹೆಚ್ಚು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ!',
+    test4Name: 'ಲಕ್ಷ್ಮಿ ದೇವಿ',
+    test4Role: 'ಬೊಟಿಕ್ ಮಾಲೀಕ',
+    test4Text: 'ನನ್ನ ಬೊಟಿಕ್ ವೆಬ್ಸೈಟ್‌ನಿಂದ ನಾನು ತುಂಬಾ ಸಂತೋಷವಾಗಿದ್ದೇನೆ. ವಿನ್ಯಾಸ ಆಧುನಿಕವಾಗಿದೆ.',
+
+    // FAQ
+    faqTitle: 'ಪದೇ ಪದೇ ಕೇಳುವ ಪ್ರಶ್ನೆಗಳು',
+    faqSubtitle: 'ಪ್ರಶ್ನೆಗಳಿವೆಯೇ? ನಮ್ಮ ಬಳಿ ಉತ್ತರಗಳಿವೆ',
+    faq1Q: 'ನನ್ನ ವ್ಯಾಪಾರಕ್ಕೆ ವೆಬ್ಸೈಟ್ ಏಕೆ ಬೇಕು?',
+    faq1A: 'ವೆಬ್ಸೈಟ್ ನಿಮ್ಮ ವ್ಯಾಪಾರವನ್ನು Google ನಲ್ಲಿ ಕಂಡುಹಿಡಿಯಲು, ವಿಶ್ವಾಸಾರ್ಹತೆಯನ್ನು ಬೆಳೆಸಲು, ಹೊಸ ಗ್ರಾಹಕರನ್ನು ಆಕರ್ಷಿಸಲು ಮತ್ತು ನಿಮ್ಮ ಆದಾಯವನ್ನು ಬೆಳೆಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.',
+    faq2Q: 'ಎಷ್ಟು ದಿನ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ?',
+    faq2A: 'ಸ್ಟ್ಯಾಂಡರ್ಡ್ ವ್ಯಾಪಾರ ವೆಬ್ಸೈಟ್ 5-7 ಕೆಲಸದ ದಿನಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ಕಸ್ಟಮ್ ವೈಶಿಷ್ಟ್ಯಗಳಿರುವ ಸಂಕೀರ್ಣ ವೆಬ್ಸೈಟ್‌ಗಳು 10-15 ದಿನಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬಹುದು.',
+    faq3Q: 'ನೀವು ಡೊಮೇನ್ ಮತ್ತು ಹೋಸ್ಟಿಂಗ್ ಒದಗಿಸುತ್ತೀರಾ?',
+    faq3A: 'ಹೌದು! ನಾವು ನಮ್ಮ ಪ್ಯಾಕೇಜ್‌ಗಳ ಭಾಗವಾಗಿ ಸಂಪೂರ್ಣ ಡೊಮೇನ್ ನೋಂದಣಿ ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಹೋಸ್ಟಿಂಗ್ ಅನ್ನು ಒದಗಿಸುತ್ತೇವೆ.',
+    faq4Q: 'ನನ್ನ ವೆಬ್ಸೈಟ್ Google ನಲ್ಲಿ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆಯೇ?',
+    faq4A: 'ಖಂಡಿತ! ನಮ್ಮ ಎಲ್ಲಾ ವೆಬ್ಸೈಟ್‌ಗಳು SEO-ಆಪ್ಟಿಮೈಜ್ ಆಗಿವೆ ಮತ್ತು ನಾವು ಅವುಗಳನ್ನು ಇಂಡೆಕ್ಸಿಂಗ್‌ಗಾಗಿ Google ಗೆ ಸಲ್ಲಿಸುತ್ತೇವೆ.',
+    faq5Q: 'ನಾನು ನಂತರ ಅಪ್ಡೇಟ್ ಮಾಡಬಹುದೇ?',
+    faq5A: 'ಹೌದು, ನಾವು ಸುಲಭ ವಿಷಯ ನಿರ್ವಹಣೆ ಮತ್ತು ನಿರಂತರ ಬೆಂಬಲವನ್ನು ಒದಗಿಸುತ್ತೇವೆ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ನವೀಕರಣಗಳನ್ನು ವಿನಂತಿಸಬಹುದು.',
+
+    // Contact
+    contactTitle: 'ಸಂಪರ್ಕದಲ್ಲಿರಿ',
+    contactSubtitle: 'ನಿಮ್ಮ ವ್ಯಾಪಾರವನ್ನು ಆನ್ಲೈನ್ನಲ್ಲಿ ಬೆಳೆಸಲು ಸಿದ್ಧರಾಗಿದ್ದೀರಾ? ಇಂದೇ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ!',
+    contactName: 'ನಿಮ್ಮ ಹೆಸರು',
+    contactPhone: 'ಫೋನ್ ಸಂಖ್ಯೆ',
+    contactBusiness: 'ವ್ಯಾಪಾರ ಹೆಸರು',
+    contactMessage: 'ನಿಮ್ಮ ಸಂದೇಶ',
+    contactSend: 'ವಿಚಾರಣೆ ಕಳುಹಿಸಿ',
+    contactWhatsApp: 'WhatsApp',
+    contactCall: 'ಕರೆ ಮಾಡಿ',
+    contactInfoTitle: 'ಸಂಪರ್ಕ ಮಾಹಿತಿ',
+    contactAddress: 'ಕರ್ನಾಟಕ, ಭಾರತ',
+    contactEmail: 'info@vijayleads.com',
+    contactAvail: 'ವಾರದ 7 ದಿನಗಳು ಲಭ್ಯ',
+    contactMapLabel: 'Google Maps ಸ್ಥಳ',
+
+    // Footer
+    footerTagline: 'ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಗಳಿಗೆ ಡಿಜಿಟಲ್ ಪಾಲುದಾರ',
+    footerMission: 'ಸ್ಥಳೀಯ ವ್ಯಾಪಾರಗಳನ್ನು ಆನ್ಲೈನ್ನಲ್ಲಿ ಬೆಳೆಸಲು ಸಹಾಯ ಮಾಡುತ್ತಿದ್ದೇವೆ.',
+    footerQuickLinks: 'ತ್ವರಿತ ಲಿಂಕ್‌ಗಳು',
+    footerServicesTitle: 'ಸೇವೆಗಳು',
+    footerCopyright: '© 2026 Vijay.Leads. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.'
+  }
+};
+
+// =============================================
+//  State
+// =============================================
+let currentLang = 'en';
+let countersAnimated = false;
+
+// =============================================
+//  DOM Ready
+// =============================================
+document.addEventListener('DOMContentLoaded', () => {
+  initScrollAnimations();
+  initNavScroll();
+  initParticles();
+  initCounterObserver();
+  updateLangDisplay();
+
+  // Close language dropdown on outside click
+  document.addEventListener('click', (e) => {
+    const langSwitch = document.querySelector('.lang-switch');
+    if (langSwitch && !langSwitch.contains(e.target)) {
+      langSwitch.classList.remove('active');
+    }
+  });
+});
+
+// =============================================
+//  Language Switching
+// =============================================
+function switchLanguage(lang) {
+  currentLang = lang;
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (translations[lang] && translations[lang][key]) {
+      if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+        el.placeholder = translations[lang][key];
+      } else {
+        el.textContent = translations[lang][key];
+      }
+    }
+  });
+
+  updateLangDisplay();
+  document.querySelector('.lang-switch')?.classList.remove('active');
+}
+
+function updateLangDisplay() {
+  const langLabel = document.getElementById('currentLangLabel');
+  if (langLabel) {
+    langLabel.textContent = currentLang === 'en' ? '🇬🇧 EN' : '🇮🇳 ಕನ್ನಡ';
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.lang === currentLang);
+  });
+}
+
+function toggleLangDropdown(e) {
+  e.stopPropagation();
+  document.querySelector('.lang-switch')?.classList.toggle('active');
+}
+
+// =============================================
+//  FAQ Accordion
+// =============================================
+function toggleFAQ(id) {
+  const item = document.getElementById(id);
+  const isActive = item.classList.contains('active');
+
+  // Close all FAQs
+  document.querySelectorAll('.faq-item').forEach(faq => faq.classList.remove('active'));
+
+  // Toggle clicked
+  if (!isActive) item.classList.add('active');
+}
+
+// =============================================
+//  Mobile Menu
+// =============================================
+function toggleMobileMenu() {
+  const menu = document.getElementById('mobileMenu');
+  const hamburger = document.querySelector('.hamburger');
+  menu.classList.toggle('active');
+  hamburger.classList.toggle('active');
+  document.body.style.overflow = menu.classList.contains('active') ? 'hidden' : '';
+}
+
+function closeMobileMenu() {
+  document.getElementById('mobileMenu')?.classList.remove('active');
+  document.querySelector('.hamburger')?.classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+// =============================================
+//  Scroll Animations (IntersectionObserver)
+// =============================================
+function initScrollAnimations() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, {
+    threshold: 0.08,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+}
+
+// =============================================
+//  Navbar Scroll Effect
+// =============================================
+function initNavScroll() {
+  const nav = document.getElementById('navbar');
+  const scrollTopBtn = document.querySelector('.scroll-top');
+
+  window.addEventListener('scroll', () => {
+    // Nav background on scroll
+    if (window.scrollY > 60) {
+      nav.classList.add('nav-scrolled');
+    } else {
+      nav.classList.remove('nav-scrolled');
+    }
+
+    // Scroll-to-top button visibility
+    if (scrollTopBtn) {
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 500);
+    }
+  }, { passive: true });
+}
+
+// =============================================
+//  Scroll to Top
+// =============================================
+function scrollToTop() {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// =============================================
+//  Hero Particles
+// =============================================
+function initParticles() {
+  const container = document.getElementById('particles');
+  if (!container) return;
+
+  const count = window.innerWidth < 768 ? 15 : 35;
+
+  for (let i = 0; i < count; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.top = Math.random() * 100 + '%';
+    p.style.setProperty('--tx', (Math.random() - 0.5) * 250 + 'px');
+    p.style.setProperty('--ty', (Math.random() - 0.5) * 250 + 'px');
+    p.style.animationDuration = (Math.random() * 12 + 6) + 's';
+    p.style.animationDelay = (Math.random() * 6) + 's';
+    const size = (Math.random() * 4 + 1.5) + 'px';
+    p.style.width = size;
+    p.style.height = size;
+    container.appendChild(p);
+  }
+}
+
+// =============================================
+//  Counter Animation
+// =============================================
+function initCounterObserver() {
+  const statsSection = document.getElementById('stats');
+  if (!statsSection) return;
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting && !countersAnimated) {
+        countersAnimated = true;
+        animateCounters();
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+
+  observer.observe(statsSection);
+}
+
+function animateCounters() {
+  document.querySelectorAll('.counter').forEach(counter => {
+    const target = parseInt(counter.dataset.target);
+    const suffix = counter.dataset.suffix || '';
+    const prefix = counter.dataset.prefix || '';
+    const duration = 2200;
+    const start = performance.now();
+
+    function update(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      // Ease out cubic
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.floor(eased * target);
+      counter.textContent = prefix + current + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(update);
+      } else {
+        counter.textContent = prefix + target + suffix;
+      }
+    }
+
+    requestAnimationFrame(update);
+  });
+}
+
+// =============================================
+//  Contact Form Handler
+// =============================================
+function handleContactForm(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('contactFormName').value.trim();
+  const phone = document.getElementById('contactFormPhone').value.trim();
+  const business = document.getElementById('contactFormBusiness').value.trim();
+  const message = document.getElementById('contactFormMessage').value.trim();
+
+  if (!name || !phone) {
+    alert(currentLang === 'en'
+      ? 'Please fill in your name and phone number.'
+      : 'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ಭರ್ತಿ ಮಾಡಿ.');
+    return;
+  }
+
+  const waText = `Hello Vijay.Leads!\n\nName: ${name}\nPhone: ${phone}\nBusiness: ${business}\nMessage: ${message}`;
+  const waUrl = `https://wa.me/918546813507?text=${encodeURIComponent(waText)}`;
+  window.open(waUrl, '_blank');
+}
+
+// =============================================
+//  Smooth Scroll for Anchor Links
+// =============================================
+document.addEventListener('click', (e) => {
+  const link = e.target.closest('a[href^="#"]');
+  if (link) {
+    e.preventDefault();
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      closeMobileMenu();
+    }
+  }
+});
+
+  </script>
+
+</body>
+</html>
