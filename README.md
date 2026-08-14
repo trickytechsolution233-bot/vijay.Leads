@@ -1,2 +1,2 @@
 # vijay.Leads
-Landing pagde
+Landing page
